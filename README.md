@@ -1,37 +1,61 @@
 # E-Commerce Customer Shopping Behavior Analysis
 
-## Project Overview
-This project analyzes customer shopping behavior to identify purchasing patterns, customer preferences, and opportunities to improve business performance through data-driven decision-making.
+## 1. Project Overview
 
-## Tools and Technologies
-- Python
-- Pandas
-- MySQL
-- Power BI
-- Google Colab
-- GitHub
+This end-to-end data analytics project examines customer shopping behavior to identify purchasing trends, improve customer engagement, and support strategic business decisions.
 
-## Project Objectives
-- Analyze customer spending patterns.
-- Identify top-performing products.
-- Evaluate the impact of discounts on purchasing behavior.
-- Analyze customer loyalty and subscription behavior.
-- Segment customers based on purchase history.
-- Develop an interactive business intelligence dashboard.
+## 2. Business Problem
 
-## Project Methodology
-1. Data cleaning and preprocessing
-2. Exploratory data analysis
-3. SQL queries and business analysis
-4. Data visualization
+A retail company seeks to better understand customer purchasing behavior to improve sales, customer satisfaction, and long-term loyalty.
+
+The project investigates how demographics, discounts, product reviews, payment preferences, and purchasing patterns influence consumer decisions.
+
+## 3. Business Objective
+
+How can the company leverage consumer shopping data to identify trends, improve customer engagement, and optimize marketing and product strategies?
+
+## 4. Tools and Technologies
+
+- Python — Data cleaning and preprocessing
+- Pandas — Data manipulation
+- MySQL — Business analysis and SQL queries
+- Power BI — Interactive dashboards and visualization
+- Google Colab — Python development
+- GitHub — Project documentation and version control
+
+## 5. Project Workflow
+
+1. Data collection and preparation
+2. Data cleaning and transformation
+3. Exploratory data analysis
+4. SQL-based business analysis
 5. Interactive dashboard development
-6. Business recommendations
+6. Business insights and recommendations
 
-## Project Files
-- Python analysis notebook
-- Power BI dashboard
+## 6. Business Analysis
+
+- Customer spending patterns
+- Revenue by demographic group
+- Customer segmentation
+- Product performance
+- Discount effectiveness
+- Subscription behavior
+- Customer loyalty and repeat purchases
+- Shipping preferences
+
+## 7. Project Deliverables
+
+- Business Problem Statement
+- Python Jupyter Notebook
+- SQL queries
+- Power BI interactive dashboard
+- Final analytical report
 - Project presentation
-- Supporting project documentation
 
-## Skills Demonstrated
-Data Analytics, SQL, Python, Business Intelligence, Customer Segmentation, Data Visualization, and Business Reporting.
+## 8. Skills Demonstrated
+
+Data Analytics | Python | SQL | Power BI | Data Visualization | Business Intelligence | Customer Segmentation | Data Storytelling | Problem-Solving
+
+## 9. Project Purpose
+
+This independent portfolio project demonstrates the practical application of data analytics techniques to retail business challenges and data-driven decision-making.
